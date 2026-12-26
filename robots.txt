@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lengthbetweenburn.github.io/divinity-original-sin-2-save-editor/sitemap.xml
